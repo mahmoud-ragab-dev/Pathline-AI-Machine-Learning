@@ -44,7 +44,13 @@ Building a Convolutional Neural Network (CNN) to classify images into Cats and D
 
 ## Certificate
 
-**AI & Machine Learning – Level 2 (Intermediate)**
+**Pathline – AI & Machine Learning**
+
+- **Level:** Level 2 – Intermediate
+- **Issued:** November 29, 2026
+- **Certificate ID:** 00B9580B
+
+[📄 View Original Certificate (PDF)](Certificate/pathline-certificate-00b9580b.pdf)
 
 - **Issued by:** Pathline
 - **Issue Date:** November 29, 2026
