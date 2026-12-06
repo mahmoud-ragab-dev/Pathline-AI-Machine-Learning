@@ -1,5 +1,3 @@
-# Pathline-AI-Machine-Learning-Level-2.pdf
-y practical AI &amp; Machine Learning training projects at Pathline
 # Pathline – AI & Machine Learning Training
 
 This repository documents my practical work and projects during the **AI & Machine Learning – Level 2 (Intermediate)** training program at Pathline.
@@ -18,13 +16,13 @@ This repository documents my practical work and projects during the **AI & Machi
 Working with datasets and preparing data for machine learning models.
 
 ### 02. Random Forest – Feature Importance Analysis
-Applying Random Forest techniques and analyzing feature importance to understand the contribution of different features to model predictions.
+Applying Random Forest techniques and analyzing feature importance.
 
 ### 03. End-to-End Machine Learning Pipeline
 Building a complete machine learning workflow, from data preparation to model training and evaluation.
 
 ### 04. CNN Image Classifier – Cats vs Dogs
-Building a Convolutional Neural Network (CNN) to classify images into two categories: Cats and Dogs.
+Building a Convolutional Neural Network (CNN) to classify images into Cats and Dogs.
 
 **Status:** In Progress
 
@@ -42,9 +40,10 @@ Building a Convolutional Neural Network (CNN) to classify images into two catego
 
 ## Certificate
 
-AI & Machine Learning – Level 2 (Intermediate)
+**AI & Machine Learning – Level 2 (Intermediate)**
 
-Issued by Pathline – November 29, 2026.
+- **Issued by:** Pathline
+- **Issue Date:** November 29, 2026
 
 ## Learning Goals
 
@@ -53,18 +52,7 @@ Issued by Pathline – November 29, 2026.
 - Apply machine learning algorithms.
 - Build and evaluate predictive models.
 - Gain experience with deep learning and CNNs.
-## Certificate
 
-### Pathline – AI & Machine Learning
-
-**Level:** Level 2 – Intermediate
-
-**Issued:** November 29, 2026
-## Certificate
-
-![Pathline Certificate](Certificate/Pathline-AI-ML-Certificate.png)
-
-[View Original Certificate (PDF)](Certificate/Pathline-AI-ML-Certificate.pdf)
 ---
 
 **Author:** Mahmoud Ragab  
