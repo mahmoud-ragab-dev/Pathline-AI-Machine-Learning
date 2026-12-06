@@ -53,20 +53,17 @@ Issued by Pathline – November 29, 2026.
 - Apply machine learning algorithms.
 - Build and evaluate predictive models.
 - Gain experience with deep learning and CNNs.
-- ## Certificate
+## Certificate
 
 ### Pathline – AI & Machine Learning
 
-- **Level:** Level 2 – Intermediate
-- **Organization:** Pathline
-- **Issue Date:** November 29, 2026
-- **Certificate ID:** 00B9580B
+**Level:** Level 2 – Intermediate
 
-**Certificate Preview:**
+**Issued:** November 29, 2026
 
-![Pathline Certificate](Certificate/Pathline-AI-ML-Certificate.pdf)
+![Pathline Certificate](Certificate/Pathline-AI-ML-Certificate.png)
 
-[View Certificate (PDF)](Certificate/Pathline-AI-ML-Certificate.pdf)
+[View Original Certificate (PDF)](Certificate/Pathline-AI-ML-Certificate.pdf)
 
 ---
 
